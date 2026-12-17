@@ -143,15 +143,15 @@ kbd {
     align-items: center;
     gap: 10px;
     width: 270px;
+    min-height: 36px;
     flex-shrink: 0;
     margin-left: auto;
     background: var(--subtle);
     color: var(--muted);
     text-align: left;
 }
-.search-trigger > span:first-child {
-    font-size: 23px;
-    line-height: 24px;
+.icon-search {
+    stroke-width: 1.75;
 }
 .search-trigger kbd {
     margin-left: auto;
@@ -401,7 +401,7 @@ body:has(dialog[open]) {
         padding: 6px 10px;
         gap: 5px;
     }
-    .search-trigger > span:nth-child(2),
+    .search-trigger > span,
     .search-trigger kbd {
         display: none;
     }

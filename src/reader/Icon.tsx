@@ -1,4 +1,5 @@
 const paths = {
+    search: 'M3 11a8 8 0 1 0 16 0 8 8 0 1 0-16 0Z M16.66 16.66 21 21',
     chevron: 'm9 5 7 7-7 7',
     folder: 'M3 7V5a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Z',
     markdown: 'M5 3h9l5 5v13H5Z M14 3v5h5 M8 17v-5l2 3 2-3v5 M16 12v5m-2-2 2 2 2-2',

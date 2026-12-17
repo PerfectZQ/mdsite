@@ -17,12 +17,12 @@
     padding: 15px 20px;
     border-bottom: 1px solid var(--line);
 }
-.search-bar > span {
-    font-size: 27px;
+.search-bar > .icon-search {
     color: var(--muted);
 }
 .search-bar input {
     min-width: 0;
+    min-height: 44px;
     flex: 1;
     border: 0;
     background: none;
@@ -106,7 +106,6 @@
     }
     .search-bar input {
         font-size: 16px;
-        min-height: 44px;
     }
     .search-status > span {
         display: none;

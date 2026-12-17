@@ -3,6 +3,7 @@ import {Navigation} from './DocumentNavigation'
 import {MarkdownDocument} from './MarkdownDocument'
 import {DocumentActions} from './DocumentActions'
 import {DocumentPagination} from './DocumentPagination'
+import {Icon} from './Icon'
 import {ReadingPreferences} from './ReadingPreferences'
 import {MobileChapters, PageOutline} from './TableOfContents'
 import {SearchDialog} from './search/SearchDialog'
@@ -133,7 +134,7 @@ export function DocumentationSite({catalog}: {catalog: Catalog}) {
                     <span className="brand-label">文档</span>
                 </a>
                 <button className="search-trigger" aria-label="搜索文档" onClick={() => search.current?.showModal()}>
-                    <span aria-hidden="true">⌕</span>
+                    <Icon name="search" />
                     <span>搜索文档…</span>
                     <kbd>⌘ K</kbd>
                 </button>

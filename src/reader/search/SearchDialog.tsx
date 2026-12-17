@@ -1,4 +1,5 @@
 import {useDeferredValue, useMemo, useRef, useState} from 'react'
+import {Icon} from '../Icon'
 import {documentHref} from '../navigation'
 import {createSearchIndex, searchSections, searchExcerpt, searchPattern} from './search'
 import type {Catalog} from '../../catalog.ts'
@@ -64,7 +65,7 @@ export function SearchDialog({
             }}
         >
             <div className="search-bar">
-                <span aria-hidden="true">⌕</span>
+                <Icon name="search" />
                 <input
                     ref={input}
                     autoFocus
